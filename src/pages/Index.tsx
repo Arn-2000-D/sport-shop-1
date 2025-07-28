@@ -12,35 +12,35 @@ import { Users, TrendingUp, Calendar, Star } from 'lucide-react';
 const Index = () => {
   const products = [
     {
-      image: "https://images.unsplash.com/photo-1544347481-6d069ca4529a?w=400&h=300&fit=crop",
+      image: "/img/boxing-gloves.png",
       title: "Professional Boxing Gloves",
       price: "$89.99",
       originalPrice: "$129.99"
     },
     {
-      image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop",
+      image: "/img/finger-strength.png",
       title: "Heavy Training Bag",
       price: "$199.99",
       originalPrice: "$299.99"
     },
     {
-      image: "https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=400&h=300&fit=crop",
+      image: "/img/boxing-bandage.png",
       title: "Speed Bag Platform",
       price: "$149.99"
     },
     {
-      image: "https://images.unsplash.com/photo-1526401485004-46910ecc8e51?w=400&h=300&fit=crop",
+      image: "/img/boxing-gloves1.png",
       title: "Boxing Headgear",
       price: "$79.99",
       originalPrice: "$119.99"
     },
     {
-      image: "https://images.unsplash.com/photo-1506606401543-2e73709cebb4?w=400&h=300&fit=crop",
+      image: "/img/boxing-shoes.png",
       title: "Training Hand Wraps",
       price: "$24.99"
     },
     {
-      image: "https://images.unsplash.com/photo-1434596922112-19c563067271?w=400&h=300&fit=crop",
+      image: "/img/boxing-tools.png",
       title: "Boxing Shoes",
       price: "$139.99",
       originalPrice: "$189.99"
@@ -49,13 +49,19 @@ const Index = () => {
 
   const teamMembers = [
     {
-      image: "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?w=200&h=200&fit=crop",
+      image: "/avatar/finger.png",
       name: "Mike Champion",
       role: "Head Trainer",
       description: "Former world champion with 20+ years of experience in professional boxing training."
     },
+   
     {
-      image: "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?w=200&h=200&fit=crop",
+      image: "/avatar/me.png",
+      name: "Sarah Fighter",
+      role: "Equipment Specialist",
+      description: "Expert in boxing gear selection and professional equipment consultation."
+    },{
+      image: "/avatar/orji.png",
       name: "Sarah Fighter",
       role: "Equipment Specialist",
       description: "Expert in boxing gear selection and professional equipment consultation."
@@ -129,14 +135,14 @@ const Index = () => {
 
       {/* Team Section */}
       <section className="relative z-10 py-20 px-4">
-        <div className="container mx-auto">
+        <div className="container-fluid  mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 text-white">
             Meet Our Champions
           </h2>
           <p className="text-xl text-gray-300 text-center mb-12">
             Learn from the best trainers and experts in the boxing world
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+          <div className="grid  md:grid-cols-4 gap-8 max-w-4xl mx-auto">
             {teamMembers.map((member, index) => (
               <Avatar key={index} {...member} />
             ))}

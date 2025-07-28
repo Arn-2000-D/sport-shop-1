@@ -11,7 +11,7 @@ interface ProductCardProps {
 
 export const ProductCard = ({ image, title, price, originalPrice }: ProductCardProps) => {
   return (
-    <Card className="group cursor-pointer border-0 bg-white/10 backdrop-blur-md hover:bg-white/20 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+    <Card style={{border:'1px solid white' , borderRadius:'0px'}} className="group cursor-pointer border-0 bg-white/10 backdrop-blur-md hover:bg-white/20 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
       <CardContent className="p-6">
         <div className="relative overflow-hidden rounded-lg mb-4">
           <img
