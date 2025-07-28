@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button';
 import { X, Star, Gift } from 'lucide-react';
 
 export const WelcomeModal = () => {
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(true);
 
   useEffect(() => {
     const hasSeenModal = localStorage.getItem('hasSeenWelcomeModal');
@@ -22,8 +22,8 @@ export const WelcomeModal = () => {
   };
 
   return (
-    <Dialog open={isOpen} onOpenChange={handleClose}>
-      <DialogContent className="max-w-2xl bg-gradient-to-br from-black/90 to-gray-900/90 border-gold/30 text-white overflow-hidden">
+    <Dialog  open={isOpen} onOpenChange={handleClose}>
+      <DialogContent style={{height:'100vh', overflowY:'auto'}} className="max-w-2xl bg-gradient-to-br from-black/90 to-gray-900/90 border-gold/30 text-white overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-gold/5 to-gold-dark/5 opacity-20"></div>
         
         <button
