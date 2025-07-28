@@ -11,13 +11,42 @@ export const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-navbar backdrop-blur-md border-b border-white/10">
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-        {/* Logo */}
+        {/* 3D Golden Logo */}
         <div className="flex items-center">
-          <div className="text-3xl font-bold text-gold animate-glow">
-            <span className="relative">
+          <div className="relative">
+            <div className="text-4xl font-bold text-gold transform perspective-1000 rotate-x-12 rotate-y-6">
+              <span className="relative inline-block transform-gpu" 
+                    style={{
+                      textShadow: `
+                        0 1px 0 hsl(var(--gold-dark)),
+                        0 2px 0 hsl(var(--gold-dark)),
+                        0 3px 0 hsl(var(--gold-dark)),
+                        0 4px 0 hsl(var(--gold-dark)),
+                        0 5px 0 hsl(var(--gold-dark)),
+                        0 6px 0 hsl(var(--gold-dark)),
+                        0 7px 0 hsl(var(--gold-dark)),
+                        0 8px 0 hsl(var(--gold-dark)),
+                        0 0 20px rgba(255, 215, 0, 0.5),
+                        0 0 40px rgba(255, 215, 0, 0.3)
+                      `,
+                      background: 'linear-gradient(45deg, #FFD700, #FFA500, #FFD700)',
+                      WebkitBackgroundClip: 'text',
+                      WebkitTextFillColor: 'transparent',
+                      backgroundClip: 'text'
+                    }}>
+                ARNE
+              </span>
+            </div>
+            <div className="absolute inset-0 text-4xl font-bold opacity-30 blur-sm"
+                 style={{
+                   background: 'linear-gradient(45deg, #FFD700, #FFA500)',
+                   WebkitBackgroundClip: 'text',
+                   WebkitTextFillColor: 'transparent',
+                   backgroundClip: 'text',
+                   transform: 'translateZ(-10px)'
+                 }}>
               ARNE
-              <div className="absolute inset-0 bg-gradient-to-r from-gold to-gold-dark bg-clip-text text-transparent animate-shimmer"></div>
-            </span>
+            </div>
           </div>
         </div>
 
