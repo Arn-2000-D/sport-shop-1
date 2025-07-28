@@ -54,12 +54,12 @@ export const StarBackground = () => {
         // Draw star
         ctx.beginPath();
         ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(255, 215, 0, ${star.opacity})`;
+        ctx.fillStyle = `rgba(255, 255, 255, ${star.opacity})`;
         ctx.fill();
         
         // Add glow effect
-        ctx.shadowBlur = 20;
-        ctx.shadowColor = 'gold';
+        ctx.shadowBlur = 15;
+        ctx.shadowColor = 'white';
         ctx.fill();
         ctx.shadowBlur = 0;
       });

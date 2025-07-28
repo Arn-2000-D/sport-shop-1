@@ -13,37 +13,55 @@ export const Navbar = () => {
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
         {/* 3D Golden Logo */}
         <div className="flex items-center">
-          <div className="relative">
-            <div className="text-4xl font-bold text-gold transform perspective-1000 rotate-x-12 rotate-y-6">
-              <span className="relative inline-block transform-gpu" 
+          <div className="relative perspective-1000">
+            {/* Main logo */}
+            <div className="text-5xl font-orbitron font-black text-gold transform-gpu animate-glow">
+              <span className="relative inline-block" 
                     style={{
                       textShadow: `
-                        0 1px 0 hsl(var(--gold-dark)),
-                        0 2px 0 hsl(var(--gold-dark)),
-                        0 3px 0 hsl(var(--gold-dark)),
-                        0 4px 0 hsl(var(--gold-dark)),
-                        0 5px 0 hsl(var(--gold-dark)),
-                        0 6px 0 hsl(var(--gold-dark)),
-                        0 7px 0 hsl(var(--gold-dark)),
-                        0 8px 0 hsl(var(--gold-dark)),
-                        0 0 20px rgba(255, 215, 0, 0.5),
-                        0 0 40px rgba(255, 215, 0, 0.3)
+                        0 1px 0 #B8860B,
+                        0 2px 0 #B8860B,
+                        0 3px 0 #B8860B,
+                        0 4px 0 #B8860B,
+                        0 5px 0 #B8860B,
+                        0 6px 0 #B8860B,
+                        0 7px 0 #B8860B,
+                        0 8px 0 #B8860B,
+                        0 9px 0 #B8860B,
+                        0 10px 0 #B8860B,
+                        0 15px 25px rgba(0, 0, 0, 0.8),
+                        0 0 30px rgba(255, 215, 0, 0.8),
+                        0 0 60px rgba(255, 215, 0, 0.6),
+                        0 0 90px rgba(255, 215, 0, 0.4)
                       `,
-                      background: 'linear-gradient(45deg, #FFD700, #FFA500, #FFD700)',
+                      background: 'linear-gradient(45deg, #FFD700 0%, #FFA500 25%, #FFD700 50%, #FF8C00 75%, #FFD700 100%)',
                       WebkitBackgroundClip: 'text',
                       WebkitTextFillColor: 'transparent',
-                      backgroundClip: 'text'
+                      backgroundClip: 'text',
+                      transform: 'rotateX(15deg) rotateY(-10deg) translateZ(20px)',
+                      filter: 'drop-shadow(0 0 20px rgba(255, 215, 0, 0.5))'
                     }}>
                 ARNE
               </span>
             </div>
-            <div className="absolute inset-0 text-4xl font-bold opacity-30 blur-sm"
+            
+            {/* Shadow layer */}
+            <div className="absolute inset-0 text-5xl font-orbitron font-black opacity-20 blur-md"
                  style={{
-                   background: 'linear-gradient(45deg, #FFD700, #FFA500)',
+                   background: 'linear-gradient(45deg, #B8860B, #8B4513)',
                    WebkitBackgroundClip: 'text',
                    WebkitTextFillColor: 'transparent',
                    backgroundClip: 'text',
-                   transform: 'translateZ(-10px)'
+                   transform: 'rotateX(15deg) rotateY(-10deg) translateZ(-20px) translateY(5px)'
+                 }}>
+              ARNE
+            </div>
+            
+            {/* Deep shadow */}
+            <div className="absolute inset-0 text-5xl font-orbitron font-black opacity-10 blur-lg"
+                 style={{
+                   color: '#000',
+                   transform: 'rotateX(15deg) rotateY(-10deg) translateZ(-40px) translateY(10px) translateX(3px)'
                  }}>
               ARNE
             </div>
